@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,cost_price
+PROD_001,Full Cream Milk 1L,Dairy & Bread,68,56
+PROD_002,Brown Whole Wheat Bread,Dairy & Bread,55,42
+PROD_003,Farm Fresh Eggs (6 pcs),Dairy & Bread,54,41
+PROD_004,Greek Yogurt Berry 100g,Dairy & Bread,45,32
+PROD_005,Salted Butter 100g,Dairy & Bread,58,47
+PROD_006,Paneer Fresh Malai 200g,Dairy & Bread,95,74
+PROD_007,Alphonso Mangoes (1 kg),Fruits & Vegetables,180,130
+PROD_008,Organic Bananas (6 pcs),Fruits & Vegetables,48,33
+PROD_009,Red Onions (1 kg),Fruits & Vegetables,42,29
+PROD_010,Hybrid Tomatoes (1 kg),Fruits & Vegetables,38,25
+PROD_011,Baby Spinach Pack 250g,Fruits & Vegetables,35,22
+PROD_012,Avocado Hass Imported (1 pc),Fruits & Vegetables,145,102
+PROD_013,Classic Salted Potato Chips,Snacks & Munchies,40,26
+PROD_014,Peri Peri Makhana 80g,Snacks & Munchies,110,72
+PROD_015,Dark Chocolate Sea Salt Bar,Snacks & Munchies,150,98
+PROD_016,Roasted Almonds 200g,Snacks & Munchies,240,175
+PROD_017,Nacho Cheese Tortilla Crisps,Snacks & Munchies,65,43
+PROD_018,Cold Brew Coffee Bottle 250ml,Beverages,90,58
+PROD_019,Tender Coconut Water 200ml,Beverages,45,31
+PROD_020,Valencia Orange Juice 1L,Beverages,135,95
+PROD_021,Sparkling Lime Soda Can,Beverages,40,24
+PROD_022,Masala Chai Premix Pack,Beverages,160,110
+PROD_023,Basmati Rice Aged 1kg,Staples & Cooking,140,108
+PROD_024,Cold Pressed Groundnut Oil 1L,Staples & Cooking,260,205
+PROD_025,Toor Dal Unpolished 1kg,Staples & Cooking,165,130
+PROD_026,Chakki Fresh Atta 5kg,Staples & Cooking,245,198
+PROD_027,Himalayan Pink Salt 1kg,Staples & Cooking,85,55
+PROD_028,Aloe Vera Face Wash 100ml,Personal Care,175,112
+PROD_029,SPF 50 Matte Sunscreen 50g,Personal Care,349,215
+PROD_030,Herbal Anti-Dandruff Shampoo,Personal Care,220,145
+PROD_031,Charcoal Toothpaste 150g,Personal Care,115,74
+PROD_032,Liquid Dishwash Gel 750ml,Home & Cleaning,155,105
+PROD_033,Floor Disinfectant Citrus 1L,Home & Cleaning,185,125
+PROD_034,Kitchen Tissue Roll (2 ply),Home & Cleaning,95,62
+PROD_035,Garbage Bags Biodegradable,Home & Cleaning,120,78
+PROD_036,USB-C Fast Charging Cable,Instant Electronics,299,165
+PROD_037,AA Alkaline Batteries (4 pack),Instant Electronics,140,88
+PROD_038,Wired Earphones with Mic,Instant Electronics,399,230
+PROD_039,LED Smart Bulb 9W,Instant Electronics,249,150
+PROD_040,Portable Mini Desk Fan,Instant Electronics,499,310
